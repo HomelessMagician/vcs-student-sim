@@ -859,7 +859,7 @@ window.gameState= gameState;
     showScores() {
       renderer.dialogHeading.textContent = 'SCORES';
       renderer.dialogContent.appendChild(createFragment([
-        'Local scores not implemented yet.'
+        'not doin allat'
       ]));
     },
     showModes() {
