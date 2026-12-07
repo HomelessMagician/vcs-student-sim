@@ -322,30 +322,6 @@ window.gameState= gameState;
                 return true;
               }
             }
-            // {
-            //   label: "I'm sick and twisted",
-            //   action: async () => {
-            //     renderer.schoolContent.appendChild(createFragment([
-            //       '\n',
-            //       span('', 'Blood spurts from a students\'s head. Screams echo across the classroom and spill out into the hall.'),
-            //       '\n\n',
-            //       span('', 'Your former classmates try to run, but they can\'t get very far. With you blocking the only doorway, the only way out is the realm of the Grim Reaper...'),
-            //       '\n\n',
-            //       span('', 'You move through the halls, going from classroom after classroom. They\'ll get you in the end, but what does it matter now?'),
-            //       '\n\n',
-            //       span('end-msg', 'ENDING: death'),
-            //       '\n\n',
-            //       span('the-end', 'GAME OVER'),
-            //       '\n\n',
-            //       span('button', '[try again]', clicks.reload)
-            //     ]));
-            //     if (renderer.volunteerBtn) disableBtn(renderer.volunteerBtn, 'There\'s no school in the afterlife.');
-            //     if (renderer.doHWBtn) disableBtn(renderer.doHWBtn, 'There\'s no school in the afterlife.');
-            //     if (renderer.studyBtn) disableBtn(renderer.studyBtn, 'There\'s no school in the afterlife.');
-            //     if (renderer.sleepBtn) disableBtn(renderer.sleepBtn, 'There\'s no school in the afterlife.');
-            //     return true;
-            //   }
-            // }
           ]
         );
         return;
@@ -690,30 +666,6 @@ window.gameState= gameState;
               return true;
             }
           }
-          // {
-          //   label: "I'm sick and twisted",
-          //   action: async () => {
-          //     renderer.schoolContent.appendChild(createFragment([
-          //       '\n',
-          //       span('', 'Blood spurts from a classmate\'s head. Screams echo across the classroom and spill out into the hall.'),
-          //       '\n\n',
-          //       span('', 'Your former classmates try to run, but they can\'t get very far. With you blocking the only doorway, the only way out is the realm of the Grim Reaper...'),
-          //       '\n\n',
-          //       span('', 'You move through the halls, going from classroom after classroom. They\'ll get you in the end, but what does it matter now?'),
-          //       '\n\n',
-          //       span('end-msg', 'ENDING: death'),
-          //       '\n\n',
-          //       span('the-end', 'GAME OVER'),
-          //       '\n\n',
-          //       span('button', '[try again]', clicks.reload)
-          //     ]));
-          //     if (renderer.volunteerBtn) disableBtn(renderer.volunteerBtn, 'There\'s no school in the afterlife.');
-          //     if (renderer.doHWBtn) disableBtn(renderer.doHWBtn, 'There\'s no school in the afterlife.');
-          //     if (renderer.studyBtn) disableBtn(renderer.studyBtn, 'There\'s no school in the afterlife.');
-          //     if (renderer.sleepBtn) disableBtn(renderer.sleepBtn, 'There\'s no school in the afterlife.');
-          //     return true;
-          //   }
-          // }
         ]
       );
     }
